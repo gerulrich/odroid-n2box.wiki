@@ -22,7 +22,7 @@ preserve-environment=true
 
 ### Install sudo and other dependencies:
 ```
-schroot -c bionic -u root
+schroot -c focal_armhf -u root
 # inside chroot as root
 apt-get update
 apt-get install sudo
@@ -31,6 +31,6 @@ exit
 
 ```
 #chroot as regular odroid user
-schroot -c bionic
+schroot -c focal_armhf
 sudo apt-get install build-essential git binutils gcc g++ autopoint autoconf automake gettext autotools-dev cmake curl default-jre devscripts wget vim quilt jq
 ```
