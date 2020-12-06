@@ -9,11 +9,11 @@ sudo cp /etc/apt/sources.list /srv/chroot/bionic-armhf/etc/apt/
 
 ### Create file for schroot:
 ```
-sudo vim /etc/schroot/chroot.d/bionic_armhf.conf
+sudo vim /etc/schroot/chroot.d/focal_armhf.conf
 [focal_armhf]
 description=Ubuntu focal
 type=directory
-directory=/home/chroot/bionic-armhf
+directory=/home/chroot/focal-armhf
 personality=linux
 root-users=odroid,kodi
 users=odroid,kodi
