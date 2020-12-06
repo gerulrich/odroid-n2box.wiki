@@ -3,8 +3,8 @@
 ```
 sudo apt-get install schroot debootstrap
 sudo debootstrap --variant=buildd --arch armhf focal /home/chroot/focal-armhf http://ports.ubuntu.com/ubuntu-ports
-sudo cp /etc/resolv.conf /srv/chroot/bionic-armhf/etc/resolv.conf
-sudo cp /etc/apt/sources.list /srv/chroot/bionic-armhf/etc/apt/
+sudo cp /etc/resolv.conf /home/chroot/focal-armhf/etc/resolv.conf
+sudo cp /etc/apt/sources.list /home/chroot/focal-armhf/etc/apt/
 ```
 
 ### Create file for schroot:
