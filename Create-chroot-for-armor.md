@@ -25,6 +25,9 @@ preserve-environment=true
 schroot -c focal_armhf -u root
 # inside chroot as root
 apt-get update
+apt-get install locales
+dpkg-reconfigure locales
+#choose 159 (en_US-UTF8)
 apt-get install sudo
 exit
 ```
