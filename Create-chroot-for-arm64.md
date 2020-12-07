@@ -18,4 +18,8 @@ personality=linux
 root-users=odroid,kodi
 users=odroid,kodi
 preserve-environment=true
+
+
+schroot -c focal
+sudo apt-get install build-essential git binutils gcc g++ autopoint autoconf automake gettext autotools-dev cmake curl default-jre devscripts wget vim quilt jq
 ```
